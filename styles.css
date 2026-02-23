@@ -1,0 +1,43 @@
+html {
+    background-color: green;
+    color: wheat;
+}
+
+.main-nav-link {
+    font-size: 20px;
+    /* tweaning  */
+    transition: all 20ms;
+}
+
+.main-nav-link:link {
+    text-decoration: none;
+}
+
+.main-nav-link:visited {
+    color: black;
+}
+
+.main-nav-link:focus {
+    color: white;
+}
+
+.main-nav-link:hover {
+    color:yellow;
+    text-emphasis: circle;
+    cursor: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"><path fill="%23000" d="M22 11c-4.96 0-9-4.04-9-9 0-1.32-2-1.32-2 0 0 4.96-4.04 9-9 9-1.32 0-1.32 2 0 2 4.96 0 9 4.04 9 9 0 1.32 2 1.32 2 0 0-4.96 4.04-9 9-9 1.32 0 1.32-2 0-2Z"></path></svg>'), crosshair;
+}
+
+.main-nav-link:active {
+    color: orange;
+}
+
+.site-id{
+    padding: 20px;
+    background-color:white;
+}
+.site-id:hover {
+    background-color: yellow; 
+    padding: 50px;
+    /* tweaning  */
+    transition: all 500ms;
+}
